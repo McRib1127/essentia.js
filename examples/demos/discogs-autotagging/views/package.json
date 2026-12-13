@@ -16,12 +16,12 @@
     "pico-emitter": "^1.1.0",
     "seedrandom": "^3.0.5",
     "tiny-emitter": "^2.1.0",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "vue": "^3.2.16"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^1.9.3",
+    "@vitejs/plugin-vue": "^6.1.1",
     "sass": "^1.50.1",
-    "vite": "^2.9.10"
+    "vite": "^8.4.2"
   }
 }
